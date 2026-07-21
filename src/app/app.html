@@ -1,0 +1,311 @@
+<div class="container my-5">
+
+  <div class="card shadow-lg border-0">
+
+    <div class="card-header bg-primary text-white">
+      <h3 class="mb-0">Parent Feedback Form</h3>
+    </div>
+
+
+    <div class="card-body">
+
+      <form #userForm="ngForm" (ngSubmit)="adddata(userForm.value)">
+        <!-- Parent Name -->
+        <div class="mb-3">
+          <label class="form-label">
+            Parent/Guardian Name *
+          </label>
+
+          <input 
+            type="text"
+            class="form-control"
+            name="parentName"
+            ngModel
+            required>
+        </div>
+
+
+
+        <!-- Student Name -->
+        <div class="mb-3">
+
+          <label class="form-label">
+            Student Name *
+          </label>
+
+          <input 
+            type="text"
+            class="form-control"
+            name="studentName"
+            ngModel
+            required>
+
+        </div>
+
+
+
+        <!-- Satisfaction -->
+        <div class="mb-3">
+
+          <label>
+            Overall Satisfaction *
+          </label>
+
+          <select 
+            class="form-select"
+            name="satisfaction"
+            ngModel
+            required>
+
+            <option value="">Select</option>
+            <option>Very Satisfied</option>
+            <option>Satisfied</option>
+            <option>Neutral</option>
+            <option>Dissatisfied</option>
+            <option>Very Dissatisfied</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Progress -->
+        <div class="mb-3">
+
+          <label>
+            Child's Progress *
+          </label>
+
+          <select 
+            class="form-select"
+            name="progress"
+            ngModel>
+
+            <option value="">Select</option>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+            <option>Needs Improvement</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Understanding -->
+        <div class="mb-3">
+
+          <label>
+            Understanding of Concepts *
+          </label>
+
+          <select 
+            class="form-select"
+            name="understanding"
+            ngModel>
+
+            <option value="">Select</option>
+            <option>Yes, Completely</option>
+            <option>Mostly</option>
+            <option>Partially</option>
+            <option>Not Yet</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Teaching Quality -->
+        <div class="mb-3">
+
+          <label>
+            Teaching Quality *
+          </label>
+
+          <select 
+            class="form-select"
+            name="teachingQuality"
+            ngModel>
+
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+            <option>Needs Improvement</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Communication -->
+        <div class="mb-3">
+
+          <label>
+            Communication *
+          </label>
+
+          <select 
+            class="form-select"
+            name="communication"
+            ngModel>
+
+            <option>Very Satisfied</option>
+            <option>Satisfied</option>
+            <option>Neutral</option>
+            <option>Dissatisfied</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Homework -->
+        <div class="mb-3">
+
+          <label>
+            Homework & Practice *
+          </label>
+
+          <select 
+            class="form-select"
+            name="homework"
+            ngModel>
+
+            <option>Strongly Agree</option>
+            <option>Agree</option>
+            <option>Neutral</option>
+            <option>Disagree</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Interest -->
+        <div class="mb-3">
+
+          <label>
+            Child's Interest *
+          </label>
+
+          <select 
+            class="form-select"
+            name="interest"
+            ngModel>
+
+            <option>Significantly Increased</option>
+            <option>Somewhat Increased</option>
+            <option>No Change</option>
+            <option>Decreased</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Pace -->
+        <div class="mb-3">
+
+          <label>
+            Course Pace *
+          </label>
+
+          <select 
+            class="form-select"
+            name="pace"
+            ngModel>
+
+            <option>Too Fast</option>
+            <option>Just Right</option>
+            <option>Too Slow</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Support -->
+        <div class="mb-3">
+
+          <label>
+            Instructor Support *
+          </label>
+
+          <select 
+            class="form-select"
+            name="support"
+            ngModel>
+
+            <option>Always</option>
+            <option>Most of the Time</option>
+            <option>Sometimes</option>
+            <option>Rarely</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Recommendation -->
+        <div class="mb-3">
+
+          <label>
+            Would you recommend this course? *
+          </label>
+
+          <select 
+            class="form-select"
+            name="recommendation"
+            ngModel>
+
+            <option>Definitely</option>
+            <option>Probably</option>
+            <option>Not Sure</option>
+            <option>Probably Not</option>
+            <option>No</option>
+
+          </select>
+
+        </div>
+
+
+
+        <!-- Comments -->
+        <div class="mb-4">
+
+          <label>
+            Additional Comments
+          </label>
+
+          <textarea
+            class="form-control"
+            rows="5"
+            name="comments"
+            ngModel
+            placeholder="Write your feedback...">
+          </textarea>
+
+        </div>
+
+
+
+        <button class="btn btn-primary w-100">Submit Feedback</button>
+
+
+      </form>
+
+
+    </div>
+
+  </div>
+
+</div>

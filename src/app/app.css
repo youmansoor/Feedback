@@ -1,0 +1,26 @@
+body{
+    background:#f8f9fa;
+}
+
+.card{
+    border-radius:15px;
+}
+
+.card-header{
+    border-radius:15px 15px 0 0;
+}
+
+label{
+    margin-bottom:8px;
+}
+
+.form-select,
+.form-control{
+    border-radius:10px;
+}
+
+button{
+    height:50px;
+    border-radius:10px;
+    font-weight:600;
+}
